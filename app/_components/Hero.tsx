@@ -137,7 +137,7 @@ const Hero = () => {
         </h1>
 
         {/* Subheading */}
-        <p className="mt-1 max-w-2xl text-lg text-gray-600 sm:text-xl whitespace-normal md:whitespace-nowrap">
+        <p className="mt-1 max-w-2xl text-lg text-teal-900 sm:text-xl whitespace-normal md:whitespace-nowrap">
           Tell me what you want, and I'll handle the rest: Flights, Hotels,
           trip Planner - all in seconds
         </p>

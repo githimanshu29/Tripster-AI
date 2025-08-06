@@ -3,6 +3,7 @@ import { Outfit } from "next/font/google";
 import "./globals.css";
 import Provider from "./provider";
 import { ClerkProvider } from "@clerk/nextjs";
+import { ConvexClientProvider } from "./ConvexClientProvider";
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -23,9 +24,9 @@ export default function RootLayout({
       className={outfit.className}
        
       >
-        <Provider>
+        <ConvexClientProvider>
         {children}
-        </Provider>
+        </ConvexClientProvider>
       </body>
     </html>
     </ClerkProvider>
