@@ -23,7 +23,7 @@ function Provider({
     const CreateNewUser = async () => {
         if (user) {
             const result = await CreateUser({
-                email: user?.primaryEmailAddress?.emailAddress,
+                email: user?.primaryEmailAddress?.emailAddress || '',
                 imageUrl: user?.imageUrl,
                 name: user?.fullName || ''
             });
