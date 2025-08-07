@@ -27,7 +27,7 @@ function Provider({
                 imageUrl: user?.imageUrl,
                 name: user?.fullName || ''
             });
-            setUserDetail(result);
+            setUserDetail(result);// the result is the user data returned by the backend mutation
         }
     };
 
